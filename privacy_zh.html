@@ -1,19 +1,62 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-CN">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ToF | 隐私政策</title>
-<link rel="stylesheet" href="policy.css">
-<header>ToF <small>Android · ru.tof</small></header>
-<a href="index.html">语言</a>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>隐私政策 — 照片上的文字</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; line-height: 1.7; color: #333; }
+        h1 { color: #007AFF; }
+        h2 { color: #333; margin-top: 24px; }
+        a { color: #007AFF; }
+        .lang-switcher { margin: 20px 0; }
+        select.lang-select { padding: 12px 20px; border-radius: 10px; border: 2px solid #007AFF; background: white; font-size: 16px; color: #333; cursor: pointer; }
+        select.lang-select:focus { outline: none; border-color: #0055cc; box-shadow: 0 0 0 3px rgba(0,122,255,0.2); }
+        .version { color: #888; font-size: 14px; }
+    </style>
+</head>
+<body>
+<div class="lang-switcher">
+    <select class="lang-select" onchange="if(this.value) location.href=this.value">
+        <option value="">🌐 选择语言 / Select language</option>
+        <option value="privacy_ru.html">🇷🇺 Русский</option>
+        <option value="privacy_en.html">🇬🇧 English</option>
+        <option value="privacy_zh.html" selected>🇨🇳 中文</option>
+        <option value="privacy_es.html">🇪🇸 Español</option>
+        <option value="privacy_de.html">🇩🇪 Deutsch</option>
+        <option value="privacy_fr.html">🇫🇷 Français</option>
+        <option value="privacy_hi.html">🇮🇳 हिन्दी</option>
+        <option value="privacy_pt.html">🇵🇹 Português</option>
+    </select>
+</div>
+
 <h1>隐私政策</h1>
-<p>2026 年 12 月 28 日</p>
-<h2>照片和项目</h2>
-<p>ToF 在设备上编辑照片，无需注册。通过 Android 系统选择器选择照片，无需授权访问整个相册。ToF 在应用私有空间保存照片副本（包括已有的 EXIF 元数据）、缩略图、文字、绘图、图层及编辑设置。应用将这些文件和偏好设置排除在备份和设备迁移之外，不会将项目内容发送给开发者或广告 SDK。</p>
-<h2>导出和删除</h2>
-<p>ToF 通过 Android MediaStore 在 Pictures/ToF 中创建新的 JPG 或 PNG 文件。获得授权的其他应用可访问或同步这些文件。项目会保留至您在项目列表中确认删除。清除应用数据或卸载 ToF 会删除所有项目和偏好设置。原图和导出的图片需在相册中单独删除。</p>
-<h2>广告</h2>
-<p>启用广告的版本可能在启动时通过 Yandex Mobile Ads 请求广告。您可在 SDK 初始化前拒绝个性化广告，这不影响编辑功能，但仍可能看到非个性化广告。为投放广告和评估效果，Yandex 可能处理 IP 地址、Android 广告标识符、设备和网络信息、安装来源及广告互动数据。ToF 使用互联网并检查网络状态，已关闭 SDK 的位置跟踪。有关保留期限和用户权利，请参阅 <a href="https://yandex.com/legal/confidential/">Yandex 隐私政策</a>。</p>
-<p>在 Android 设置中清除 ToF 数据会重置本地保存的选择，同时删除所有项目。请先导出所需图片。此操作不会删除已发送给 Yandex 的数据。</p>
-<footer>开发者：LUKONICHEV DMITRII IGOREVICH<br><a href="mailto:silder160590@gmail.com">silder160590@gmail.com</a></footer>
+<p class="version">版本：1.0.0 | 最后更新：2026年9月14日</p>
+<p><strong>开发者：</strong> Dmitrii Igorevich Lukonichev</p>
+
+<p>本隐私政策说明由 Dmitrii Igorevich Lukonichev（以下简称“开发者”）开发的“照片上的文字”应用（以下简称“应用”）如何处理用户信息。</p>
+
+<h2>1. 信息的收集和使用</h2>
+<p>应用本身不会收集用户创建的清单内容，也不会将其传输给开发者。所有清单、物品名称及其数量均存储在设备本地。</p>
+
+<h2>2. 广告</h2>
+<p>为支持免费版本，应用可能使用 Yandex Mobile Ads 广告 SDK。</p>
+<p>广告 SDK 可能处理设备技术信息，以及展示广告、衡量广告效果和个性化广告所需的数据。根据设备设置，可能会处理与广告标识符、设备特征、广告互动及其他技术参数有关的信息。</p>
+<p>数据由广告服务提供商按照其隐私政策进行处理。</p>
+<p>Yandex 隐私政策：<a href="https://yandex.com/legal/confidential/">yandex.com/legal/confidential/</a></p>
+<p>Yandex Mobile Ads 支持 GDPR 的要求；对于欧洲经济区和瑞士的用户，SDK 对相关数据的处理应考虑已获得的用户同意。</p>
+
+<h2>3. 用户权利</h2>
+<p>您可以随时通过操作系统的标准方式卸载应用。卸载时，您在应用中创建的所有清单、物品和设置都将被删除。可能已通过广告 SDK 传输的数据将按照相应提供商的隐私政策进行处理，无法通过卸载应用来删除。</p>
+<p>您也可以随时通过设备设置清除应用数据，或在设备设置中禁止应用访问广告标识符，以撤回您对数据处理的同意。</p>
+
+<h2>4. 政策变更</h2>
+<p>我们可能不时更新本政策。建议您定期查看此页面。</p>
+
+<h2>5. 联系方式</h2>
+<p>开发者：Dmitrii Igorevich Lukonichev<br>
+如有疑问，请联系我们：<a href="mailto:silder160590@gmail.com">silder160590@gmail.com</a></p>
+
+<p><a href="index.html">← 返回语言选择</a></p>
+</body>
 </html>

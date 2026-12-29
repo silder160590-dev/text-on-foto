@@ -1,19 +1,62 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ToF | Confidentialité</title>
-<link rel="stylesheet" href="policy.css">
-<header>ToF <small>Android · ru.tof</small></header>
-<a href="index.html">Langues</a>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de confidentialité — Texte sur photo</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; line-height: 1.7; color: #333; }
+        h1 { color: #007AFF; }
+        h2 { color: #333; margin-top: 24px; }
+        a { color: #007AFF; }
+        .lang-switcher { margin: 20px 0; }
+        select.lang-select { padding: 12px 20px; border-radius: 10px; border: 2px solid #007AFF; background: white; font-size: 16px; color: #333; cursor: pointer; }
+        select.lang-select:focus { outline: none; border-color: #0055cc; box-shadow: 0 0 0 3px rgba(0,122,255,0.2); }
+        .version { color: #888; font-size: 14px; }
+    </style>
+</head>
+<body>
+<div class="lang-switcher">
+    <select class="lang-select" onchange="if(this.value) location.href=this.value">
+        <option value="">🌐 Choisir la langue</option>
+        <option value="privacy_ru.html">🇷🇺 Русский</option>
+        <option value="privacy_en.html">🇬🇧 English</option>
+        <option value="privacy_zh.html">🇨🇳 中文</option>
+        <option value="privacy_es.html">🇪🇸 Español</option>
+        <option value="privacy_de.html">🇩🇪 Deutsch</option>
+        <option value="privacy_fr.html" selected>🇫🇷 Français</option>
+        <option value="privacy_hi.html">🇮🇳 हिन्दी</option>
+        <option value="privacy_pt.html">🇵🇹 Português</option>
+    </select>
+</div>
+
 <h1>Politique de confidentialité</h1>
-<p>28 décembre 2026</p>
-<h2>Photos et projets</h2>
-<p>ToF fonctionne sur votre appareil sans compte. Le sélecteur Android donne accès à la photo choisie sans ouvrir toute la galerie. ToF conserve dans son espace privé une copie avec les métadonnées EXIF disponibles, une miniature, les textes, dessins, calques et modifications. Ces fichiers et préférences sont exclus des sauvegardes et transferts entre appareils. Aucun contenu du projet n’est envoyé au développeur ou au SDK publicitaire.</p>
-<h2>Exportation et suppression</h2>
-<p>Android MediaStore crée des fichiers JPG ou PNG dans Pictures/ToF. Les applications autorisées peuvent y accéder et les synchroniser. Les projets restent enregistrés jusqu’à confirmation de leur suppression dans la liste. Effacer les données de ToF ou désinstaller l’application supprime tous les projets et réglages. Supprimez les originaux et les exports séparément dans la galerie.</p>
-<h2>Publicité</h2>
-<p>Les versions avec publicité peuvent demander une annonce à Yandex Mobile Ads au lancement. Avant l’initialisation du SDK, vous pouvez refuser la personnalisation et continuer à utiliser l’éditeur. Des annonces non personnalisées restent possibles. Pour diffuser et mesurer la publicité, Yandex peut traiter l’adresse IP, l’identifiant publicitaire Android, les données de l’appareil et du réseau, la source d’installation et les interactions publicitaires. ToF utilise Internet et consulte l’état du réseau. Le suivi de localisation du SDK est désactivé. Conservation et droits : <a href="https://yandex.com/legal/confidential/">politique de Yandex</a>.</p>
-<p>Effacer les données de ToF sous Android réinitialise votre choix local et supprime tous les projets. Exportez vos images au préalable. Les données déjà transmises à Yandex ne sont pas effacées.</p>
-<footer>Développeur : LUKONICHEV DMITRII IGOREVICH<br><a href="mailto:silder160590@gmail.com">silder160590@gmail.com</a></footer>
+<p class="version">Version : 1.0.0 | Dernière mise à jour : 14 septembre 2026</p>
+<p><strong>Développeur :</strong> Dmitrii Igorevich Lukonichev</p>
+
+<p>La présente Politique de confidentialité décrit comment l’application « Texte sur photo » (ci-après l’« Application »), développée par Dmitrii Igorevich Lukonichev (ci-après le « Développeur »), traite les informations concernant les utilisateurs.</p>
+
+<h2>1. Collecte et utilisation des informations</h2>
+<p>L’Application ne collecte pas elle-même le contenu des listes créées par l’utilisateur et ne le transmet pas au développeur. Toutes les listes, les noms des articles et leurs quantités sont stockés localement sur l’appareil.</p>
+
+<h2>2. Publicité</h2>
+<p>Pour soutenir la version gratuite, l’Application peut utiliser le SDK publicitaire Yandex Mobile Ads.</p>
+<p>Le SDK publicitaire peut traiter des informations techniques sur l’appareil ainsi que les données nécessaires à l’affichage, à la mesure de l’efficacité et à la personnalisation des publicités. Selon les paramètres de l’appareil, des informations liées à l’identifiant publicitaire, aux caractéristiques de l’appareil, aux interactions avec les publicités et à d’autres paramètres techniques peuvent être traitées.</p>
+<p>Les données sont traitées par le fournisseur du service publicitaire conformément à sa politique de confidentialité.</p>
+<p>Politique de confidentialité de Yandex : <a href="https://yandex.com/legal/confidential/">yandex.com/legal/confidential/</a></p>
+<p>Yandex Mobile Ads prend en charge les exigences du RGPD (GDPR) ; pour les utilisateurs de l’Espace économique européen et de la Suisse, le traitement des données concernées par le SDK doit tenir compte du consentement obtenu de l’utilisateur.</p>
+
+<h2>3. Droits de l’utilisateur</h2>
+<p>Vous pouvez désinstaller l’Application à tout moment selon la procédure habituelle de votre système d’exploitation. La désinstallation supprimera toutes les listes, tous les articles et tous les paramètres que vous avez créés dans l’Application. Les données qui ont pu être transmises par les SDK publicitaires sont traitées conformément aux politiques de confidentialité des fournisseurs concernés et ne peuvent pas être supprimées en désinstallant l’Application.</p>
+<p>Vous pouvez également effacer les données de l’Application à tout moment dans les paramètres de votre appareil ou retirer votre consentement au traitement des données en refusant à l’application l’accès à l’identifiant publicitaire dans les paramètres de votre appareil.</p>
+
+<h2>4. Modifications de la politique</h2>
+<p>Nous pouvons mettre à jour cette Politique de temps à autre. Nous vous recommandons de consulter régulièrement cette page.</p>
+
+<h2>5. Contact</h2>
+<p>Développeur : Dmitrii Igorevich Lukonichev<br>
+Si vous avez des questions, contactez-nous à l’adresse suivante : <a href="mailto:silder160590@gmail.com">silder160590@gmail.com</a></p>
+
+<p><a href="index.html">← Retour au choix de la langue</a></p>
+</body>
 </html>

@@ -1,19 +1,62 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="hi">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ToF | गोपनीयता नीति</title>
-<link rel="stylesheet" href="policy.css">
-<header>ToF <small>Android · ru.tof</small></header>
-<a href="index.html">भाषाएँ</a>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>गोपनीयता नीति — फ़ोटो पर टेक्स्ट</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; line-height: 1.7; color: #333; }
+        h1 { color: #007AFF; }
+        h2 { color: #333; margin-top: 24px; }
+        a { color: #007AFF; }
+        .lang-switcher { margin: 20px 0; }
+        select.lang-select { padding: 12px 20px; border-radius: 10px; border: 2px solid #007AFF; background: white; font-size: 16px; color: #333; cursor: pointer; }
+        select.lang-select:focus { outline: none; border-color: #0055cc; box-shadow: 0 0 0 3px rgba(0,122,255,0.2); }
+        .version { color: #888; font-size: 14px; }
+    </style>
+</head>
+<body>
+<div class="lang-switcher">
+    <select class="lang-select" onchange="if(this.value) location.href=this.value">
+        <option value="">🌐 भाषा चुनें / Select language</option>
+        <option value="privacy_ru.html">🇷🇺 Русский</option>
+        <option value="privacy_en.html">🇬🇧 English</option>
+        <option value="privacy_zh.html">🇨🇳 中文</option>
+        <option value="privacy_es.html">🇪🇸 Español</option>
+        <option value="privacy_de.html">🇩🇪 Deutsch</option>
+        <option value="privacy_fr.html">🇫🇷 Français</option>
+        <option value="privacy_hi.html" selected>🇮🇳 हिन्दी</option>
+        <option value="privacy_pt.html">🇵🇹 Português</option>
+    </select>
+</div>
+
 <h1>गोपनीयता नीति</h1>
-<p>28 दिसंबर 2026</p>
-<h2>फ़ोटो और प्रोजेक्ट</h2>
-<p>ToF बिना खाते के आपके डिवाइस पर काम करता है। Android के फ़ोटो चयनकर्ता से आप पूरी गैलरी की अनुमति दिए बिना तस्वीर चुनते हैं। ऐप अपने निजी स्टोरेज में उपलब्ध EXIF मेटाडेटा सहित तस्वीर की प्रति, थंबनेल, टेक्स्ट, चित्र, लेयर और बदलाव रखता है। इन फ़ाइलों और सेटिंग को बैकअप और डिवाइस ट्रांसफ़र से बाहर रखा जाता है। ToF प्रोजेक्ट की सामग्री डेवलपर या विज्ञापन SDK को नहीं भेजता।</p>
-<h2>निर्यात और हटाना</h2>
-<p>Android MediaStore नई JPG या PNG फ़ाइलें Pictures/ToF में रखता है। अनुमति वाले दूसरे ऐप इन्हें पढ़ या सिंक कर सकते हैं। प्रोजेक्ट सूची में हटाने की पुष्टि करने तक प्रोजेक्ट रहते हैं। ToF का डेटा साफ़ करने या ऐप हटाने से सभी प्रोजेक्ट और सेटिंग मिट जाते हैं। मूल और निर्यात की गई तस्वीरें गैलरी से अलग से हटाएँ।</p>
-<h2>विज्ञापन</h2>
-<p>विज्ञापन वाले संस्करण शुरू होते समय Yandex Mobile Ads से विज्ञापन माँग सकते हैं। SDK शुरू होने से पहले आप वैयक्तिकरण से इनकार करके भी संपादन कर सकते हैं। सामान्य विज्ञापन फिर भी दिख सकते हैं। विज्ञापन दिखाने और उनका असर मापने के लिए Yandex आपका IP पता, Android विज्ञापन आईडी, डिवाइस और नेटवर्क की जानकारी, इंस्टॉलेशन का स्रोत और विज्ञापनों से जुड़ी गतिविधि संसाधित कर सकता है। ToF इंटरनेट और नेटवर्क की स्थिति का उपयोग करता है। SDK में लोकेशन ट्रैकिंग बंद है। डेटा रखने की अवधि और अधिकारों के लिए <a href="https://yandex.com/legal/confidential/">Yandex की नीति</a> देखें।</p>
-<p>Android सेटिंग में ToF का डेटा साफ़ करने से आपका स्थानीय चयन रीसेट होगा और सभी प्रोजेक्ट मिट जाएँगे। पहले फ़ोटो निर्यात कर लें। इससे Yandex को पहले भेजा गया डेटा नहीं मिटता।</p>
-<footer>डेवलपर: LUKONICHEV DMITRII IGOREVICH<br><a href="mailto:silder160590@gmail.com">silder160590@gmail.com</a></footer>
+<p class="version">संस्करण: 1.0.0 | अंतिम अपडेट: 14 सितंबर 2026</p>
+<p><strong>डेवलपर:</strong> Dmitrii Igorevich Lukonichev</p>
+
+<p>यह गोपनीयता नीति बताती है कि Dmitrii Igorevich Lukonichev (आगे “डेवलपर”) द्वारा विकसित “फ़ोटो पर टेक्स्ट” ऐप (आगे “ऐप”) उपयोगकर्ताओं की जानकारी को कैसे संसाधित करता है।</p>
+
+<h2>1. जानकारी का संग्रह और उपयोग</h2>
+<p>ऐप स्वयं उपयोगकर्ता द्वारा बनाई गई सूचियों की सामग्री एकत्र नहीं करता और न ही उसे डेवलपर को भेजता है। सभी सूचियाँ, वस्तुओं के नाम और उनकी संख्या डिवाइस पर स्थानीय रूप से संग्रहीत रहती हैं।</p>
+
+<h2>2. विज्ञापन</h2>
+<p>निःशुल्क संस्करण को बनाए रखने के लिए ऐप Yandex Mobile Ads विज्ञापन SDK का उपयोग कर सकता है।</p>
+<p>विज्ञापन SDK डिवाइस की तकनीकी जानकारी और विज्ञापन दिखाने, उनकी प्रभावशीलता मापने तथा उन्हें वैयक्तिकृत करने के लिए आवश्यक डेटा संसाधित कर सकता है। डिवाइस की सेटिंग के आधार पर विज्ञापन पहचानकर्ता, डिवाइस की विशेषताओं, विज्ञापनों के साथ इंटरैक्शन और अन्य तकनीकी मापदंडों से संबंधित जानकारी संसाधित की जा सकती है।</p>
+<p>डेटा विज्ञापन सेवा प्रदाता द्वारा उसकी गोपनीयता नीति के अनुसार संसाधित किया जाता है।</p>
+<p>Yandex की गोपनीयता नीति: <a href="https://yandex.com/legal/confidential/">yandex.com/legal/confidential/</a></p>
+<p>Yandex Mobile Ads GDPR की आवश्यकताओं का समर्थन करता है; यूरोपीय आर्थिक क्षेत्र और स्विट्ज़रलैंड के उपयोगकर्ताओं के लिए SDK द्वारा संबंधित डेटा के प्रसंस्करण में उपयोगकर्ता से प्राप्त सहमति को ध्यान में रखा जाना चाहिए।</p>
+
+<h2>3. उपयोगकर्ता के अधिकार</h2>
+<p>आप अपने ऑपरेटिंग सिस्टम की मानक प्रक्रिया से किसी भी समय ऐप को अनइंस्टॉल कर सकते हैं। अनइंस्टॉल करने पर ऐप में आपके द्वारा बनाई गई सभी सूचियाँ, वस्तुएँ और सेटिंग हटा दी जाएँगी। विज्ञापन SDK द्वारा भेजा गया हो सकने वाला डेटा संबंधित प्रदाताओं की गोपनीयता नीतियों के अनुसार संसाधित किया जाता है और ऐप को अनइंस्टॉल करने से हटाया नहीं जा सकता।</p>
+<p>आप किसी भी समय अपने डिवाइस की सेटिंग के माध्यम से ऐप का डेटा साफ़ कर सकते हैं या डिवाइस की सेटिंग में ऐप को विज्ञापन पहचानकर्ता तक पहुँचने से रोककर डेटा प्रसंस्करण के लिए अपनी सहमति वापस ले सकते हैं।</p>
+
+<h2>4. नीति में बदलाव</h2>
+<p>हम समय-समय पर इस नीति को अपडेट कर सकते हैं। हम इस पृष्ठ को नियमित रूप से देखने की सलाह देते हैं।</p>
+
+<h2>5. संपर्क</h2>
+<p>डेवलपर: Dmitrii Igorevich Lukonichev<br>
+यदि आपके कोई प्रश्न हैं, तो हमसे संपर्क करें: <a href="mailto:silder160590@gmail.com">silder160590@gmail.com</a></p>
+
+<p><a href="index.html">← भाषा चयन पर वापस जाएँ</a></p>
+</body>
 </html>
